@@ -8,5 +8,14 @@
 <body>
 <?php include __DIR__ . '/includes/header.php'; ?>
 <?php include __DIR__ . '/includes/nav.php'; ?>
+<div class="page-wrapper">
+
+    <main class="main-content">
+
+    </main>
+
+    <?php // sidebar entra na branch "aba-lateral" ?>
+
+</div>
 </body>
 </html>

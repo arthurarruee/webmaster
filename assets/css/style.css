@@ -50,3 +50,17 @@ body {
 .main-nav a:hover {
     background: #3a3a3a;
 }
+
+.page-wrapper {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px;
+}
+
+.main-content {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
