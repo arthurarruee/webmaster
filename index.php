@@ -52,7 +52,7 @@ renderCardCategoria(
 
     </main>
 
-    <?php // sidebar entra na branch "aba-lateral" ?>
+    <?php include __DIR__ . '/includes/sidebar.php'; ?>
 
 </div>
 </body>
