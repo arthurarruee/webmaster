@@ -181,4 +181,9 @@ body {
     background: #fff;
     height: 120px;
 }
+.site-footer {
+    background: #737373;
+    padding: 14px 22px;
+    font-size: 13px;
+}
 

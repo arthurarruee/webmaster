@@ -31,6 +31,7 @@ require_once __DIR__ . '/includes/card-categoria.php';
             <a class="btn-leia-mais" href="artigo.php">Leia Mais</a>
         </div>
     </div>
+    <?php include __DIR__ . '/includes/footer.php'; ?>
 </section>
 <div class="cards-duplas">
     <?php
