@@ -64,3 +64,51 @@ body {
     flex-direction: column;
     gap: 12px;
 }
+.card {
+    background: #737373;
+}
+
+.card-header {
+    background: #262626;
+    padding: 14px 18px;
+    font-size: 22px;
+    text-transform: uppercase;
+}
+
+.card-body {
+    padding: 18px;
+}
+
+.destaque-body {
+    display: flex;
+    gap: 20px;
+}
+
+.destaque-imagem {
+    background: #fff;
+    width: 320px;
+    height: 260px;
+    flex-shrink: 0;
+}
+
+.destaque-texto h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.destaque-texto p {
+    line-height: 1.6;
+    margin-bottom: 14px;
+}
+
+.btn-leia-mais {
+    display: inline-block;
+    background: #d9d9d9;
+    color: #262626;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 6px 12px;
+    float: right;
+    margin-bottom: 20px;
+}

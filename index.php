@@ -11,6 +11,24 @@
 <div class="page-wrapper">
 
     <main class="main-content">
+    <section class="card card-destaque">
+    <h2 class="card-header">Destaques</h2>
+    <div class="card-body destaque-body">
+        <div class="destaque-imagem"></div>
+        <div class="destaque-texto">
+            <h3>Montando layout com CSS</h3>
+            <p>
+                Class aptent taciti sociosqu ad litora torquent per conubia nostra,
+                per inceptos himenaeos. Praesent rutrum malesuada urna.
+                Aliquam sollicitudin. Pellentesque id nisi. Duis in mi. Pellentesque
+                habitant morbi tristique senectus et netus et malesuada fames ac
+                turpis egestas. Donec ac elit. Etiam posuere venenatis ante. Nunc
+                ullamcorper neque ac justo. Donec id purus. Aenean non enim.
+            </p>
+            <a class="btn-leia-mais" href="artigo.php">Leia Mais</a>
+        </div>
+    </div>
+</section>
 
     </main>
 
