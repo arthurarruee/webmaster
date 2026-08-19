@@ -1,3 +1,6 @@
+<?php
+require_once __DIR__ . '/includes/card-categoria.php';
+?>
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -29,6 +32,15 @@
         </div>
     </div>
 </section>
+<div class="cards-duplas">
+    <?php
+    renderCardCategoria(
+        'Programação',
+        'Donec ac elit. Etiam posuere venenatis ante. Nun ullamcorper neque ac justo. Donec id alor purus. Aenean non enim eget diam aliquam tristique. Mauris pellentesque pulvinar dui.',
+        'artigo.php'
+    );
+    ?>
+</div>
 
     </main>
 
