@@ -171,3 +171,14 @@ body {
     color: #333;
 }
 
+.quadro-branco {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.quadro-item {
+    background: #fff;
+    height: 120px;
+}
+

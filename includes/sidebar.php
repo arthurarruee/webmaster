@@ -14,4 +14,10 @@
         <li>Lorem ipsum amet</li>
     </ul>
 </div>
+<div class="quadro-branco">
+    <div class="quadro-item"></div>
+    <div class="quadro-item"></div>
+    <div class="quadro-item"></div>
+    <div class="quadro-item"></div>
+</div>
 </aside>
